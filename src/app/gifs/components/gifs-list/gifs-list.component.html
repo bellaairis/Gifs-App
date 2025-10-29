@@ -1,0 +1,19 @@
+
+
+<div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+
+
+    <!-- como estoy llamando la señal que cree en el ts por eso le coloco parentesis al gifs en el for -->
+    @for (gif of gifs(); track gif) {
+
+      <!-- llamo los items por medio de la etiqueta item, el cual me va mostrar todas
+     las imagenes que contiene. luego le agrego la url de las imagenes -->
+    <gifs-list-item [imageUrl]="gif.url"/>
+              
+    }
+    
+  
+    
+</div>
+
+
